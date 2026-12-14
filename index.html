@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is the sarkari API up?</title>
+<meta name="description" content="Which Indian government APIs and developer portals answer today, and what access each one needs.">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assistant.css">
+<script type="module" src="js/render.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<main>
+  <h1>Is the sarkari API up?</h1>
+  <p class="lede">Building on Indian government APIs means finding out by trial which ones answer, which need a key nobody hands out, and which moved last month. This page calls each one and says what came back, grouped by who is allowed to use it.</p>
+  <p id="summary">Loading the last check…</p>
+  <div id="board"></div>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask the status desk</h2>
+    <p>Ask whether a service is answering, what access it needs, or which ones in a tier are down. Other agent sites can ask the same questions.</p>
+    <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>One request per service per run, from a script in this site's repo. A refusal (401 or 403) from an API that needs credentials counts as answering: the door is there and locked. Some sites refuse requests from outside India, so where the check runs matters. Tiers follow official API Setu, NIC, MeitY and NeGD pages.</p>
+  </footer>
+</main>
+</body>
+</html>
