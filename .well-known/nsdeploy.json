@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sarkari_api_status",
+      "front_man": "status_desk",
+      "aliases": [
+        "sarkari_api_status",
+        "status_desk"
+      ],
+      "url": "sarkari_api_status"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

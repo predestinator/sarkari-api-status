@@ -1,0 +1,9 @@
+{
+  "name": "sarkari-api-status",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probe": "node scripts/probe.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "brand": "Sarkari API status desk",
+  "networks": [
+    {
+      "name": "sarkari_api_status",
+      "front_man": "status_desk",
+      "hocon": "./sarkari_api_status.network.json",
+      "description": "Ask which Indian government APIs answered on the latest check, and what access each one needs.",
+      "tags": [
+        "agentified-website",
+        "govtech",
+        "india",
+        "api-status"
+      ],
+      "sample_queries": [
+        "Is the API Setu PAN verification API usable today, and what do I need to get access?",
+        "Which services did not answer on the last check?",
+        "What does the B-Partner tier mean, and which services are in it?",
+        "Can you get me an API key for DigiLocker?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only. Other sites may call this network."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "sarkari_api_status",
+    "front_man": "status_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1b1f24"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "sarkari_api_status",
+        "front_man": "status_desk",
+        "aliases": [
+          "sarkari_api_status",
+          "status_desk"
+        ],
+        "url": "sarkari_api_status"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_overview",
+      "get_service",
+      "list_tier",
+      "explain_tiers"
+    ]
+  }
+}

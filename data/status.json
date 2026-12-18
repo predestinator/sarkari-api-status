@@ -1,0 +1,173 @@
+{
+ "checkedAt": "2026-12-14T12:01:07.281Z",
+ "results": [
+  {
+   "id": "apisetu",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 3509
+  },
+  {
+   "id": "apisetu-docs",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2718
+  },
+  {
+   "id": "apisetu-signup",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2327
+  },
+  {
+   "id": "apisetu-pan",
+   "status": "locked",
+   "detail": "HTTP 401",
+   "healthy": true,
+   "ms": 2884
+  },
+  {
+   "id": "ogd-portal",
+   "status": "broken",
+   "detail": "HTTP 503",
+   "healthy": false,
+   "ms": 6570
+  },
+  {
+   "id": "ogd-pincode",
+   "status": "unreachable",
+   "detail": "ECONNRESET",
+   "healthy": false,
+   "ms": 8030
+  },
+  {
+   "id": "ogd-nokey",
+   "status": "locked",
+   "detail": "HTTP 400",
+   "healthy": true,
+   "ms": 1642
+  },
+  {
+   "id": "napix",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2514
+  },
+  {
+   "id": "napix-parivahan",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2952
+  },
+  {
+   "id": "napix-icjs",
+   "status": "unreachable",
+   "detail": "ECONNRESET",
+   "healthy": false,
+   "ms": 8027
+  },
+  {
+   "id": "napix-ecourts",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 3469
+  },
+  {
+   "id": "napix-lgd",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 1956
+  },
+  {
+   "id": "napix-parivesh",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2604
+  },
+  {
+   "id": "gst-dev",
+   "status": "unreachable",
+   "detail": "UND_ERR_SOCKET",
+   "healthy": false,
+   "ms": 5875
+  },
+  {
+   "id": "einvoice-sandbox",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2350
+  },
+  {
+   "id": "ewaybill-docs",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 724
+  },
+  {
+   "id": "itd-api",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 1039
+  },
+  {
+   "id": "digilocker-hub",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 1533
+  },
+  {
+   "id": "meripehchaan",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2174
+  },
+  {
+   "id": "abdm",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 1356
+  },
+  {
+   "id": "myscheme",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 3119
+  },
+  {
+   "id": "umang",
+   "status": "up",
+   "detail": "HTTP 200",
+   "healthy": true,
+   "ms": 2848
+  },
+  {
+   "id": "pfms",
+   "status": "unreachable",
+   "detail": "ECONNRESET",
+   "healthy": false,
+   "ms": 8019
+  },
+  {
+   "id": "cowin-public",
+   "status": "broken",
+   "detail": "HTTP 503",
+   "healthy": false,
+   "ms": 343
+  }
+ ]
+}
